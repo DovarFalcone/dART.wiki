@@ -1,6 +1,6 @@
 # Artwork Title: Vibrant Connections
 
-![Vibrant Connections](https://github.com/DovarFalcone/dART/blob/dudio/dallery/vibrant_connections/danvas_1/dart_1.jpg)
+![Vibrant Connections](https://github.com/DovarFalcone/dART/blob/main/dallery/vibrant_connections/danvas_1/dart_1.jpg)
 
 ## Artist: DovarFalcone
 
